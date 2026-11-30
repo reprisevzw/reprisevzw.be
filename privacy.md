@@ -38,6 +38,8 @@ Als organisator van de voorstelling krijgen wij van Rood Fluweel uw naam, uw e-m
 
 Met het contactformulier vragen we uw naam, uw e-mailadres en uw bericht. Die gebruiken we alleen om u te antwoorden. Het bericht komt bij ons binnen per e-mail en wordt bewaard op onze server in de Europese Unie, tot {{ _p.bewaartermijn_contact }}.
 
+**Een voorstel van antwoord.** Om u sneller te antwoorden, zoeken we bij een nieuw bericht in Rood Fluweel op wat u bij ons bestelde, en laten we de AI-dienst Claude van Anthropic (Anthropic PBC, Verenigde Staten) een antwoord voorstellen. Daarvoor krijgt Anthropic uw naam, uw e-mailadres, uw bericht en die bestellingen. Anthropic gebruikt ze niet om zijn AI te trainen. Een medewerker leest elk voorstel na en verstuurt het antwoord zelf: er wordt niets automatisch beslist of verstuurd.
+
 Om spam tegen te houden gebruikt het contactformulier hCaptcha (Intuition Machines, Inc., Verenigde Staten). hCaptcha laadt alleen op de contactpagina en ontvangt daar onder meer uw IP-adres en gegevens over uw browser, volgens [het privacybeleid van hCaptcha](https://www.hcaptcha.com/privacy).
 
 ## Als u een parkeerplaats aanvraagt
