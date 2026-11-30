@@ -64,7 +64,6 @@ exclude:
   - README.md
   - build.sh
   - serve.sh
-  - aws_lamda_getform.js
   - /tools
   - /vendor
   - /.idea
