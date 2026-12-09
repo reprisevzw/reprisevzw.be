@@ -83,6 +83,25 @@ the repo's `CLAUDE.md` (author, no attribution, strip the PR footer).
 - Next show: if this was the last one of the season, the home page and
   `/tickets` show "Het nieuwe seizoen wordt binnenkort aangekondigd".
   Point that out.
-- Photos of the evening: an archived show may get an "Enkele sfeerbeelden"
-  section with pictures in `assets/images/voorstellingen/<slug>/` (see
-  `de-padelburen.md`). Ask whether there are any.
+- Photos of the evening: ask whether there are any. If so, see step 6.
+
+## 6. Photos of the evening (optional)
+
+An archived show may end with an "Enkele sfeerbeelden" section, see
+`de-padelburen.md`. The repo is public, so:
+
+- Look at every photo before adding it. Skip near-duplicates, and photos
+  where people in the audience can be recognised.
+- Convert to `.webp`, at most 1024 px on the long side, and strip all
+  metadata (GPS position, camera, date):
+  `cwebp -q 80 -metadata none -resize 1024 0 in.jpg -o out.webp`
+  (`-resize 768 0` for a standing photo). Check with `exiftool out.webp`.
+- Name them `<slug>-<what>.webp` (`-scene`, `-zaal`, `-groeten`) in
+  `assets/images/voorstellingen/<slug>/`.
+- Add them below the story, each with a Dutch alt text:
+
+```markdown
+### Enkele sfeerbeelden
+
+![Foto van de volle zaal tijdens <Titel>]({{ site.baseurl }}/assets/images/voorstellingen/<slug>/<slug>-zaal.webp)
+```
