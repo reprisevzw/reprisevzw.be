@@ -21,3 +21,11 @@ cast:
 Wanneer een Vlaamse slager zijn vrouw bedriegt met een Hollandse schlagerzangeres, heeft hij heel wat te verbergen voor het thuisfront en vooral voor de klanten. Niet veel later staat de zangeres voor zijn deur, dus moet onze beenhouwer de hulp inroepen van zijn trouwe huurder, in de kelder, om een préparé van goed gekruide leugens samen te stellen.
 
 Het duurt echter niet lang voor de misverstanden zich beginnen op te stapelen en de slagersvrouw gehakt wil maken van haar ontrouwe echtgenoot... De hamvraag wordt dus hoe onze twee heren zich hieruit zullen redden!
+
+### Enkele sfeerbeelden
+
+![Foto van een scène uit De Schlagerij in de slagerij op het podium]({{ site.baseurl }}/assets/images/voorstellingen/de-schlagerij/de-schlagerij-scene.webp)
+
+![Foto van de volle zaal tijdens De Schlagerij]({{ site.baseurl }}/assets/images/voorstellingen/de-schlagerij/de-schlagerij-zaal.webp)
+
+![Foto van de cast van De Schlagerij die het publiek groet]({{ site.baseurl }}/assets/images/voorstellingen/de-schlagerij/de-schlagerij-groeten.webp)
