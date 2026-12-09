@@ -4,11 +4,6 @@ gezelschap: Backstage Producties
 datum: 2026-12-08 20:00
 affiche: /assets/images/voorstellingen/de-schlagerij/de-schlagerij-800px.webp
 kort: Een komedie die het publiek aan het lachen, gieren én smullen brengt.
-tickets: https://tickets.roodfluweel.be/nl/reprise/Show/SeatSelection/8d2a57aa-11f1-44cd-bb6f-e91151559dc5
-prijzen:
-  standaard: 28
-  groep10: 27
-  groep20: 26
 cast:
   - naam: Ianthe Tavernier
     bekend_van: De Buurtpolitie
