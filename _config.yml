@@ -23,7 +23,7 @@ analytics:
 
   ## Umami: self-hosted, counts visitors without cookies (no banner needed)
   umami:
-    url        : https://stats.reprisevzw.be
+    url        : https://stats.veemax.be
     website_id : f1986b29-7d86-4be3-bee0-25d020f3824e
 
 ## Voorstellingen: één bestand per voorstelling in _voorstellingen/
